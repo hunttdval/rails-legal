@@ -142,6 +142,10 @@ Some providers process data outside Kenya, including in the European Union and t
 United States. We rely on these providers' contractual and security safeguards for such
 transfers.
 
+**Mapbox telemetry:** the Mapbox map component sends de-identified location and usage
+data to Mapbox to improve its maps. You can opt out at any time by tapping the
+**(i)** attribution button on the map and choosing **Telemetry Settings**.
+
 We may also disclose information if required by law or to protect the safety of users
 and the public.
 
